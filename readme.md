@@ -2,9 +2,9 @@
 
 ## Oldalak
 
-- hjdkfy d - Gipsz 
-- fiodsf 
-- dfh idf
+- Főoldal - Marci
+- Kosár  - Takács Martin
+- Termékek - Kiss Barna
 
 ## Drótvázak
 
