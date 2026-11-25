@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="H3zoD1UE3Kz9_el3iUa4">
+    <mxGraphModel dx="1483" dy="805" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="570" width="600" x="100" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-2" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="80" width="600" x="100" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 40px;&quot;&gt;Header&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="220" x="287" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-4" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="80" width="600" x="100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="70" width="600" x="100" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Footer&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="367" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Kosár&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="600" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Főoldal&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="140" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Termékek&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="400" x="200" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="PZtYqB3-9va-M_mx6HtQ-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Szöveg&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="367" y="550" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
