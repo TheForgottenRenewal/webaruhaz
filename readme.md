@@ -2,9 +2,9 @@
 
 ## Oldalak
 
-- Főoldal - Marci
-- Kosár  - Takács Martin
-- Termékek - Kiss Barna
+- kosar html: Martin
+- idex html: Marci
+- egyTermek html: Barna
 
 ## Drótvázak
 

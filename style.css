@@ -25,6 +25,18 @@ nav ul{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     list-style-type: none;
+    border: 1px solid black;
+    padding: 15px;
+    margin: 10px;
+}
+
+nav li {
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 18px;
 }
 
 article {
@@ -36,7 +48,7 @@ article {
 }
 
 .termek {
-    background-color: rgb(97, 180, 216);
+    background-color: rgb(202, 221, 230);
     border: 1px solid black;
     padding: 10px;
 }

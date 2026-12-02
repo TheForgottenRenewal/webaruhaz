@@ -1,0 +1,16 @@
+body {
+    max-width: 1000px;
+    margin: auto;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "h"
+    "n"
+    "ar"
+    "f";
+    background-color: rgb(139, 200, 226);
+}
+
