@@ -1,0 +1,40 @@
+body {
+    max-width: 1000px;
+    margin: auto;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "h"
+    "n"
+    "ar"
+    "f";
+    background-color: rgb(139, 200, 226);
+}
+
+header {
+    grid-area: h;
+}
+
+nav ul{
+    grid-area: n;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+article {
+    grid-area: ar;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 10px;
+}
+
+article img {
+    width: 100%;
+}
+
+footer {
+    grid-area: f;
+}
