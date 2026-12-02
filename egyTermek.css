@@ -1,16 +1,30 @@
 body {
     max-width: 1000px;
     margin: auto;
+    background-image: url(kepek/cod_guy.jpg);
+    background-size: 37%;
 }
 
 main {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-areas: 
-    "h"
-    "n"
-    "ar"
-    "f";
     background-color: rgb(139, 200, 226);
+    border: solid grey 3px;
+}
+
+header {
+    text-align: center;
+    font-size: x-large;
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 0.5fr;
+    list-style-type: none;
+}
+
+.kartyak {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
 }
 
