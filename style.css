@@ -1,6 +1,8 @@
 body {
     max-width: 1000px;
     margin: auto;
+    background-image: url(kepek/cod_guy.jpg);
+    background-size: 37%;
 }
 
 main {
@@ -11,7 +13,7 @@ main {
     "n"
     "ar"
     "f";
-    background-color: rgb(139, 200, 226);
+    background-color: white;
 }
 
 h1 { text-align: center; }
@@ -44,9 +46,13 @@ article {
 }
 
 .termek {
-    background-color: rgb(202, 221, 230);
+    background-color: lightgray;
     border: 1px solid black;
     padding: 10px;
+}
+
+.kep {
+    padding: 0% 0% 12.5% 0%;
 }
 
 article img {
@@ -55,8 +61,7 @@ article img {
 
 footer {
     grid-area: f;
-    background-color: rgb(86, 123, 139);
+    background-color: rgb(116, 116, 116);
     padding: 20px;
     text-align: center;
-    color: white;
 }
