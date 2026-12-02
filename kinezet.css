@@ -1,0 +1,56 @@
+body {
+    max-width: 1000px;
+    margin: auto;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "h"
+    "n"
+    "ar"
+    "f";
+    background-color: rgb(139, 200, 226);
+}
+
+h1 { text-align: center; }
+
+header {
+    grid-area: h;
+}
+
+nav ul{
+    grid-area: n;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    text-align: center;
+}
+
+
+article {
+    grid-area: ar;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 10px;
+}
+
+
+
+article img {
+    width: 100%;
+}
+
+footer {
+    grid-area: f;
+    background-color: rgb(86, 123, 139);
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
