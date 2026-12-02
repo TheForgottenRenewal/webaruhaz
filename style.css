@@ -17,7 +17,10 @@ main {
     border: 3px solid grey;
 }
 
-h1 { text-align: center; }
+h1 {
+    text-align: center;
+    color: rgb(214, 115, 33);
+}
 
 header {
     grid-area: h;
