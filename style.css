@@ -1,6 +1,8 @@
 body {
     max-width: 1000px;
     margin: auto;
+    background-image: url(kepek/cod_guy.jpg);
+    background-size: 37%;
 }
 
 main {
@@ -11,27 +13,26 @@ main {
     "n"
     "ar"
     "f";
-    background-color: rgb(139, 200, 226);
+    background-color: white;
+    border: 3px solid grey;
 }
 
-h1 { text-align: center; }
+h1 {
+    text-align: center;
+    color: rgb(214, 115, 33);
+}
 
 header {
     grid-area: h;
 }
 
-nav ul{
+nav ul {
     grid-area: n;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 2fr 0.5fr;
     list-style-type: none;
-    border: 1px solid black;
-    padding: 15px;
-    margin: 10px;
-}
-
-nav li {
-    text-align: center;
+    border: 2px solid rgb(197, 197, 197);
+    background-color: rgb(197, 197, 197);
 }
 
 nav a {
@@ -48,9 +49,13 @@ article {
 }
 
 .termek {
-    background-color: rgb(202, 221, 230);
+    background-color: lightgray;
     border: 1px solid black;
     padding: 10px;
+}
+
+.kep {
+    padding: 0% 0% 12.5% 0%;
 }
 
 article img {
@@ -59,8 +64,7 @@ article img {
 
 footer {
     grid-area: f;
-    background-color: rgb(86, 123, 139);
+    background-color: rgb(116, 116, 116);
     padding: 20px;
     text-align: center;
-    color: white;
 }
