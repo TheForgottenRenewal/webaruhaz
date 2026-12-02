@@ -14,6 +14,8 @@ main {
     background-color: rgb(139, 200, 226);
 }
 
+h1 { text-align: center; }
+
 header {
     grid-area: h;
 }
@@ -21,13 +23,21 @@ header {
 nav ul{
     grid-area: n;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
 }
 
 article {
     grid-area: ar;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 10px;
+}
+
+.termek {
+    background-color: rgb(97, 180, 216);
+    border: 1px solid black;
     padding: 10px;
 }
 
@@ -37,4 +47,8 @@ article img {
 
 footer {
     grid-area: f;
+    background-color: rgb(86, 123, 139);
+    padding: 20px;
+    text-align: center;
+    color: white;
 }
