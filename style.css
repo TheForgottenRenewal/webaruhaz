@@ -30,7 +30,7 @@ header {
 nav ul {
     grid-area: n;
     display: grid;
-    grid-template-columns: 1fr 1fr 2fr 0.5fr;
+    grid-template-columns: 1fr 1fr 2fr 0.4fr 0.1fr;
     list-style-type: none;
     border: 2px solid rgb(197, 197, 197);
     background-color: rgb(197, 197, 197);

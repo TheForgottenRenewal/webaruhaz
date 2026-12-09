@@ -10,16 +10,16 @@
 
 ### Főoldal
 
-![Tux, the Linux mascot](/drotvazak/fooldal.drawio.png)
+![](/drotvazak/fooldal.drawio.png)
 
 ### Kosár
 
-![Tux, the Linux mascot](/drotvazak/kosar.drawio(1).png)
+![](/drotvazak/kosar.drawio(1).png)
 
 ### Termékek
 
-![Tux, the Linux mascot](/drotvazak/termekek.drawio.png)
+![](/drotvazak/termekek.drawio.png)
 
 ### Admin
 
-![Tux, the Linux mascot](/drotvazak/admin.drawio.png)
+![](/drotvazak/admin.drawio.png)
