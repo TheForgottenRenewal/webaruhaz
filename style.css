@@ -41,6 +41,10 @@ nav a {
     font-size: 18px;
 }
 
+.aktiv a {
+    color: rgb(214, 115, 33);
+}
+
 article {
     grid-area: ar;
     display: grid;

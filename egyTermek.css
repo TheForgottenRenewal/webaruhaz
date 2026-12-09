@@ -30,6 +30,10 @@ nav a {
     font-size: 18px;
 }
 
+.aktiv a {
+    color: rgb(214, 115, 33);
+}
+
 article img {
     max-width: 100%;
     padding: 15px 0 15px 0;
