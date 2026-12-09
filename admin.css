@@ -30,14 +30,44 @@ nav a {
     font-size: 18px;
 }
 
-table { border-collapse: collapse; }
+.aktiv a {
+    color: rgb(214, 115, 33);
+}
+
+.aktiv a:hover {
+    color: rgb(121, 60, 10);
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px;
+}
 
 th, td {
     border: 1px solid #000;
-    width: 75px;
+    width: 100px;
+    height: 35px;
     text-align: center;
 }
 
 th {
-    background-color: gray;
+    background-color: rgb(179, 147, 133);
+}
+
+footer {
+    background-color: rgb(116, 116, 116);
+    padding: 20px;
+    text-align: center;
+}
+
+@media screen and (max-width: 800px) {
+    nav ul {
+        grid-template-columns: 1fr 1fr 0.5fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    nav ul {
+        grid-template-columns: 1fr 1fr;
+    }
 }
