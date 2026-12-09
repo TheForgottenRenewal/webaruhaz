@@ -65,4 +65,8 @@ footer {
     nav ul {
         grid-template-columns: 1fr 1fr;
     }
+    article img {
+    max-width: 80%;
+    padding: 15px 0 15px 0;
+}
 }
