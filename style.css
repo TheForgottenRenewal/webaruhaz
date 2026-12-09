@@ -3,6 +3,7 @@ body {
     margin: auto;
     background-image: url(kepek/cod_guy.jpg);
     background-size: 37%;
+    background-attachment: fixed;
 }
 
 main {
@@ -67,4 +68,23 @@ footer {
     background-color: rgb(116, 116, 116);
     padding: 20px;
     text-align: center;
+}
+
+@media screen and (max-width: 800px) {
+    nav ul {
+        grid-template-columns: 1fr 1fr 0.5fr;
+    }
+    article {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    nav ul {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    article {
+        grid-template-columns: 1fr 1fr;
+    }
 }
