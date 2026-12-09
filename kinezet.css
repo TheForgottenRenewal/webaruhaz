@@ -1,19 +1,26 @@
 body {
     max-width: 1000px;
     margin: auto;
+    background-image: url(kepek/cod_guy.jpg);
+    background-size: 37%;
 }
 
 main {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 1fr;
     grid-template-areas: 
-    "h h"
-    "n n"
-    "ar as"
-    "f f";
+    "h"
+    "n"
+    "ar"
+    "f";
+    background-color: white;
+    border: 3px solid grey;
 }
 
-h1 { text-align: center; }
+h1 {
+    text-align: center;
+    color: rgb(214, 115, 33);
+}
 
 header {
     grid-area: h;
