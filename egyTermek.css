@@ -30,3 +30,7 @@ nav ul{
     grid-template-columns: 2fr 1fr;
 }
 
+h1 {
+    text-align: center;
+    color: rgb(214, 115, 33);
+}
