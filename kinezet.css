@@ -20,16 +20,18 @@ header {
     grid-area: h;
 }
 
-nav ul{
+nav ul {
     grid-area: n;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 2fr 0.5fr;
     list-style-type: none;
+    border: 2px solid rgb(197, 197, 197);
+    background-color: rgb(197, 197, 197);
 }
 
-a {
+nav a {
     text-decoration: none;
-    text-align: center;
+    font-size: 18px;
 }
 
 
