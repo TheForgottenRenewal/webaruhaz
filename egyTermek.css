@@ -3,6 +3,7 @@ body {
     margin: auto;
     background-image: url(kepek/cod_guy.jpg);
     background-size: 37%;
+    background-attachment: fixed;
 }
 
 main {
@@ -35,6 +36,8 @@ h1 {
     color: rgb(214, 115, 33);
 }
 
-@media screen and (width: 700px) {
-
+@media screen and (max-width: 700px) {
+    nav ul{
+    grid-template-columns: 1fr 1fr 2fr 0.5fr;
+}
 }
