@@ -74,6 +74,7 @@ footer {
     nav ul {
         grid-template-columns: 1fr 1fr 0.5fr;
     }
+
     article {
         grid-template-columns: 1fr 1fr 1fr;
     }

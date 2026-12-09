@@ -30,18 +30,39 @@ nav a {
     font-size: 18px;
 }
 
+article img {
+    max-width: 100%;
+    padding: 15px 0 15px 0;
+}
+
 .kartyak {
     display: grid;
     grid-template-columns: 2fr 1fr;
 }
+
 
 h1 {
     text-align: center;
     color: rgb(214, 115, 33);
 }
 
-@media screen and (max-width: 700px) {
-    nav ul{
-    grid-template-columns: 1fr 1fr 2fr 0.5fr;
+footer {
+    background-color: rgb(116, 116, 116);
+    padding: 20px;
+    text-align: center;
 }
+
+@media screen and (max-width: 800px) {
+    nav ul {
+        grid-template-columns: 1fr 1fr 0.5fr;
+    }
+    .kartyak {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    nav ul {
+        grid-template-columns: 1fr 1fr;
+    }
 }
