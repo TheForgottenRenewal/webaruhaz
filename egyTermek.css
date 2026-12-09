@@ -34,3 +34,7 @@ h1 {
     text-align: center;
     color: rgb(214, 115, 33);
 }
+
+@media screen and (width: 700px) {
+
+}
